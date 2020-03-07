@@ -28,3 +28,6 @@ forked from tokyo-metropolitan-gov/covid19
 - 官民問わず様々な人々とともに作る
 - 市民エンジニアの貢献を歓迎する
 - 情報を求める人達とともに、サイトを育てていく
+
+
+※ [Code for Sapporo Slackガイドライン](https://www.codeforsapporo.org/slack/)もご一読ください
