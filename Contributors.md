@@ -7,6 +7,7 @@
 | [watanavex](https://github.com/watanavex) | Cording |
 | [Daisuke Fukuda](https://github.com/daisuke-fukuda) | Cording |
 | [Taiyu Yoshizawa](https://github.com/Nekoya3) | Cording |
+| [Kenjiro Higashi](https://github.com/kken78) |Data Steward |
 | [Yasuto Furukawa(Code for Japan)](https://github.com/Yfuruchin) | Proposer, Coordinator|
 
-ご協力に感謝です！！！
+ほかにもたくさんの方のご協力に感謝です！！！
