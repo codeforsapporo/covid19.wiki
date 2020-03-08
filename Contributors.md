@@ -8,6 +8,7 @@
 | [Daisuke Fukuda](https://github.com/daisuke-fukuda) | Cording |
 | [Taiyu Yoshizawa](https://github.com/Nekoya3) | Cording |
 | [Kenjiro Higashi](https://github.com/kken78) |Data Steward |
+| [LITTLEKIT](https://twitter.com/LITTLEKIT) |Graphic design |
 | [Yasuto Furukawa(Code for Japan)](https://github.com/Yfuruchin) | Proposer, Coordinator|
 
 ほかにもたくさんの方のご協力に感謝です！！！
