@@ -11,6 +11,10 @@
 | [Kenjiro Higashi](https://github.com/kken78) |Data Steward |
 | [LITTLEKIT](https://twitter.com/LITTLEKIT) |Graphic design |
 | [Nobuhiro Hatano](https://github.com/nobuh) |Infrastructure |
+| [K.Yamada](https://github.com/yk-lab)|Cording|
+| [Kanahiro Iguchi](https://github.com/Kanahiro/)|Cording|
+| [K.Yamada](https://github.com/yk-lab)|Cording|
+| [Kouhei Muranaka](https://github.com/aricone)|Cording|
 
 
 ほかにもたくさんの方のご協力に感謝です！！！
