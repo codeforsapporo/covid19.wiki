@@ -4,11 +4,13 @@
 | [Takehiro Mori](https://github.com/takehirock) | Proposer, Project facilitation |
 | [Takuya Yamagata(Howmori)](https://github.com/takkundayo) | Proposer, Agitator |
 | [Kouichi Kita(Hokkaido gov.)](https://github.com/koukita) | Proposer, Data Steward |
+| [Yasuto Furukawa(Code for Japan)](https://github.com/Yfuruchin) | Proposer, Coordinator|
 | [watanavex](https://github.com/watanavex) | Cording |
 | [Daisuke Fukuda](https://github.com/daisuke-fukuda) | Cording |
 | [Taiyu Yoshizawa](https://github.com/Nekoya3) | Cording |
 | [Kenjiro Higashi](https://github.com/kken78) |Data Steward |
 | [LITTLEKIT](https://twitter.com/LITTLEKIT) |Graphic design |
-| [Yasuto Furukawa(Code for Japan)](https://github.com/Yfuruchin) | Proposer, Coordinator|
+| [Nobuhiro Hatano](https://github.com/nobuh) |Infrastructure |
+
 
 ほかにもたくさんの方のご協力に感謝です！！！
