@@ -13,7 +13,6 @@
 | [Nobuhiro Hatano](https://github.com/nobuh) |Infrastructure |
 | [K.Yamada](https://github.com/yk-lab)|Cording|
 | [Kanahiro Iguchi](https://github.com/Kanahiro/)|Cording|
-| [K.Yamada](https://github.com/yk-lab)|Cording|
 | [Kouhei Muranaka](https://github.com/aricone)|Cording|
 
 
